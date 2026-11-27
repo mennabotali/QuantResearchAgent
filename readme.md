@@ -1,4 +1,4 @@
-# 📊 QuantResearch Agent — Assistant d'Analyse Quantitative (Agentic GenAI)
+# QuantResearch Agent — Assistant d'analyse quantitative (Agentic GenAI)
 
 **Cours :** Séminaire de langages de programmation 2026 — Université de Genève
 **Travail :** Course work n°2 — Application Python utilisant un modèle d'IA générative agentique (*Agentic GenAI*)
